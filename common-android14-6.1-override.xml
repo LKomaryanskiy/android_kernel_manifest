@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <project path="common-modules/xen-virtual-device" name="xen-troops/android_kernel_xen-virtual-device" remote="github" revision="e8e31bdd245798cafca32be0c78fc28316c6ce1a" /> <!-- common-android14-6.1-xenvm-trout-ih-main -->
+  <project path="common-modules/xen-virtual-device" name="LKomaryanskiy/android_kernel_xen-virtual-device" remote="github" revision="a7eb394eed8675e22880d802f884ad1ea3eddfff" /> <!-- common-android14-6.1-xenvm-trout-ih-main -->
 </manifest>
